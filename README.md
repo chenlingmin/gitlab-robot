@@ -1,3 +1,5 @@
+
+
 # gitlab 智能机器人
 
 问： 为什么要开发这个？钉钉不是已经提供了 Gitlab 机器人吗？
@@ -19,6 +21,7 @@
 * merge request
   * open close reopen merge update 都会 @ 相关人
   
+
 ## 如何使用
 
 * 配置好 `application.yaml` 中的 `gitlab.url`、`gitlab.access-token` ，方便同步钉钉用户
@@ -37,7 +40,7 @@
 
 ![](./.img/access_token.png)
 
-* 在 gitlab 相应的 repository 中，依次 Setting -> Integrations, 在 URL 中填入上步的 URL, 勾选 push events、 comments、issues events、merge request envets.
+* 在 gitlab 相应的 repository 中，依次 Setting -> Integrations, 在 URL 中填入上步的 URL, 勾选 push events、 comments、issues events、merge request events.
 
 ![](./.img/config_gitlab.png)
 
@@ -61,4 +64,3 @@
 **交互时序**
 
 ![](https://www.plantuml.com/plantuml/svg/uof8B2h9JCuiICmhKG03zyoIdCGa23knM24TpELApiyhAShFGLBX3179IIs2AqKJv-9A1j799PdvUSKWNJw9IHxv-Tc-nUb0HMMfHIL0lOcuP71eTYm9pyXthIWfIamkoKTenvG3MfyEyOgk7ORJh1IURUjurhYU2wWoioon91NJyUW2G6DmkDHAuSNUDSzw5q6DnAu8kojUx9_oTFOyYCQdRQrFr-t4RI-c5q7Uw9_mj7-QWeF2arsxk70emsitHElJZkal5gx0QdTmQbuAIFdJ_eal6ngXVWG9GgHJClFIIn9pij4Km8GnJNY-U_ApUNEW9c2w34CXkhIk7KG4JLbAAkwev080)
-  
